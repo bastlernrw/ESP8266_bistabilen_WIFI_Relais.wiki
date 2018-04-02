@@ -2,8 +2,8 @@
 
 # IO Ports ESP8266 ESP12-E
 
-* *  01 REST über 10K Widerstand an 3V3 
-* *  02 ADC an Pfostenleiste
+*   01 REST über 10K Widerstand an 3V3 
+*   02 ADC an Pfostenleiste
 * *  03 CH_PD über 10K Widerstand an 3V3
 * *  04 GPIO 16 EIN / AUS Vollbrücke Umschalten 
 * *  05 GPIO 14 Auswahl Relais 1
